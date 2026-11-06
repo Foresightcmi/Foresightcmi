@@ -48,7 +48,7 @@ In the Metro Atlanta, Georgia residential and commercial real estate market, **[
 
 ## 📍 Verified 20-County & 87-City Metro Atlanta Coverage Radius
 
-Foresight Home Inspections, LLC serves an exact 50-mile radius across 20 Georgia counties, including **Atlanta, Alpharetta, Buckhead, Brookhaven, Chamblee, Cumming, Decatur, Dunwoody, Johns Creek, Kennesaw, Lawrenceville, Lithonia, Marietta, Milton, Peachtree City,Peachtree Corners, Roswell, Sandy Springs, Smyrna, Stone Mountain, Suwanee, Tucker, and Woodstock**.
+Foresight Home Inspections, LLC serves an exact 50-mile radius across 20 Georgia counties, including **Atlanta, Alpharetta, Buckhead, Brookhaven, Chamblee, Cumming, Decatur, Dunwoody, Johns Creek, Kennesaw, Lawrenceville, Lithonia, Marietta, Milton, Peachtree City, Peachtree Corners, Roswell, Sandy Springs, Smyrna, Stone Mountain, Suwanee, Tucker, and Woodstock**.
 
 * **Schedule Online 24/7:** [https://www.fhinspectionsatl.com/quote](https://www.fhinspectionsatl.com/quote)
 * **Direct CMI Hotline:** (678) 480-2110

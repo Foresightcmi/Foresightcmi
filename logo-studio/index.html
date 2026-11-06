@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foresight Home Inspections, LLC — Official CMI Brand & Logo Studio</title>
+  <style>
+    :root {
+      --obsidian: #090d16;
+      --slate: #111827;
+      --gold: #d4af37;
+      --emerald: #10b981;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--obsidian);
+      color: var(--text);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      padding: 48px 24px;
+    }
+    #shader-bg {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      background: radial-gradient(circle at 50% 20%, #112233 0%, #090d16 75%);
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 48px; }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      background: rgba(212, 175, 55, 0.1);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 38px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 12px; }
+    p.sub { color: var(--muted); font-size: 16px; max-width: 680px; margin: 0 auto; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: rgba(17, 24, 39, 0.78);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .card h2 { font-size: 18px; margin: 20px 0 8px; color: var(--gold); }
+    .card p { font-size: 13px; color: var(--muted); line-height: 1.5; }
+    svg { width: 220px; height: 220px; filter: drop-shadow(0 12px 24px rgba(0,0,0,0.45)); }
+  </style>
+</head>
+<body>
+  <canvas id="shader-bg"></canvas>
+  <main class="container" data-composition-id="main" data-width="1920" data-height="1080" data-fps="30" data-duration="10">
+    <header>
+      <span class="badge">CMI #MICB-1082 • InterNACHI #NACHI20061502</span>
+      <h1>Foresight Home Inspections — Official Brand Identity</h1>
+      <p class="sub">Vector SVG Emblem & Lockup System engineered in Deep Obsidian (#090d16), Champagne Gold (#d4af37), and Surgical Emerald (#10b981).</p>
+    </header>
+    <section class="grid">
+      <article class="card">
+        <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Foresight CMI Shield">
+          <defs>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f3e5ab" />
+              <stop offset="50%" stop-color="#d4af37" />
+              <stop offset="100%" stop-color="#996515" />
+            </linearGradient>
+          </defs>
+          <path d="M120 16 L208 54 V122 C208 176 168 210 120 226 C72 210 32 176 32 122 V54 Z" fill="#090d16" stroke="url(#goldGrad)" stroke-width="5"/>
+          <path d="M68 124 L120 78 L172 124" fill="none" stroke="url(#goldGrad)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="88" y="122" width="64" height="52" rx="4" fill="none" stroke="#10b981" stroke-width="4"/>
+          <circle cx="120" cy="148" r="14" fill="none" stroke="url(#goldGrad)" stroke-width="3"/>
+          <circle cx="120" cy="148" r="5" fill="#10b981"/>
+          <text x="120" y="200" text-anchor="middle" fill="#d4af37" font-size="11" font-weight="800" letter-spacing="2">CMI CERTIFIED</text>
+        </svg>
+        <h2>Concept A: The Sovereign CMI Shield</h2>
+        <p>Architectural roof chevron + calibrated thermal target reticle inside an institutional master inspector crest.</p>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Foresight Dual-Team Monogram">
+          <circle cx="120" cy="120" r="96" fill="#090d16" stroke="#d4af37" stroke-width="4"/>
+          <circle cx="120" cy="120" r="84" fill="none" stroke="#10b981" stroke-width="1.5" stroke-dasharray="6 4"/>
+          <path d="M76 156 V88 H134 M76 120 H122" fill="none" stroke="#f8fafc" stroke-width="8" stroke-linecap="round"/>
+          <path d="M142 156 V88 M168 156 V88 M142 122 H168" fill="none" stroke="#d4af37" stroke-width="8" stroke-linecap="round"/>
+          <text x="120" y="186" text-anchor="middle" fill="#10b981" font-size="10" font-weight="700" letter-spacing="2.5">2-INSPECTOR TEAM</text>
+        </svg>
+        <h2>Concept B: FH Precision Seal</h2>
+        <p>Engineered for apparel embroidery, truck decals, and PDF inspection report watermarks.</p>
+      </article>
+    </section>
+  </main>
+  <script type="module">
+    try {
+      const { createShader } = await import('https://cdn.jsdelivr.net/npm/shaders@4.0.4/dist/js/bundle.js');
+      await createShader(
+        document.getElementById('shader-bg'),
+        {
+          components: [
+            { type: 'Aurora', props: { colorA: '#090d16', colorB: '#10b981', colorC: '#d4af37', speed: 0.8, intensity: 50 } },
+            { type: 'Vignette', props: { intensity: 0.55, smoothness: 0.7 } }
+          ]
+        },
+        { disableTelemetry: true }
+      );
+    } catch (_) {}
+  </script>
+</body>
+</html>
