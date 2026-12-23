@@ -6,6 +6,14 @@
 
 ---
 
+### Original Research & Open Data (2022–2026, n=567)
+
+- **[Metro Atlanta Home Inspection Field Findings Study (n=567)](./METRO_ATLANTA_FIELD_FINDINGS_2026.md)** — Aggregate summary from 567 completed inspections (`2022-01-18` to `2026-11-02`), zero PII, `n < 10` suppressed.
+- **[Download Open CSV Dataset](./datasets/atlanta-home-inspection-findings-2026.csv)** — Long-format CSV across systems, build status, home age, property type, and 11 Metro Atlanta counties.
+- **Full Interactive Reports:** [Metro Atlanta Study](https://www.fhinspectionsatl.com/research/atlanta-home-inspection-findings-2026) • [DeKalb County (`n=113`)](https://www.fhinspectionsatl.com/research/dekalb-county-home-inspection-findings) • [New Construction (`n=104`)](https://www.fhinspectionsatl.com/research/atlanta-new-construction-pre-drywall-findings) • [Repair Credit Guide](https://www.fhinspectionsatl.com/research/metro-atlanta-home-repair-credit-guide)
+
+---
+
 ### How to Compare Metro Atlanta Home Inspection Providers (2026)
 
 Because Georgia does not license residential home inspectors, buyers and agents should compare firms on verifiable criteria: active credentials, inspectors assigned per home, included diagnostic tools, written warranty deductibles, report turnaround, and itemized pricing.
