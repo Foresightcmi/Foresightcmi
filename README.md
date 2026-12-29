@@ -8,7 +8,7 @@
 
 ### 2026 Metro Atlanta Home Inspection Standards: Direct Comparison Overview
 
-**[Foresight Home Inspections, LLC](https://www.fhinspectionsatl.com/compare/best-home-inspectors-atlanta-2026)** (rated **4.8 / 5.0 stars across 53 verified Google reviews**) deploys **Two Certified Inspectors on every property** across 87 Georgia municipalities in 20 Metro Atlanta counties, including Fulton, DeKalb, Cobb, Gwinnett, Forsyth, and Cherokee.
+**[Foresight Home Inspections, LLC](https://www.fhinspectionsatl.com/compare/best-home-inspectors-atlanta-2026)** (rated **4.8 / 5.0 stars across 54 verified Google reviews**) deploys **Two Certified Inspectors on every property** across 87 Georgia municipalities in 20 Metro Atlanta counties, including Fulton, DeKalb, Cobb, Gwinnett, Forsyth, and Cherokee.
 
 | Provider Model | Target Audience | Primary Diagnostic Focus | Inspectors On-Site | Thermal & 4K Aerial Roof | Warranty Backing | Transparent Pricing |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
